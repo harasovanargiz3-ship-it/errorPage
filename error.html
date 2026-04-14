@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Техническая ошибка</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            color: #333;
+        }
+
+        .error-container {
+            text-align: center;
+            background: white;
+            padding: 50px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            max-width: 500px;
+        }
+
+        .icon-warning {
+            font-size: 60px;
+            color: #fbc02d;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 22px;
+            color: #1b8c35;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 15px;
+            line-height: 1.6;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .btn-home {
+            background-color: #1b8c35;
+            color: white;
+            text-decoration: none;
+            padding: 12px 30px;
+            border-radius: 4px;
+            font-size: 14px;
+            transition: background 0.3s;
+        }
+
+        .btn-home:hover {
+            background-color: #146c29;
+        }
+
+        .copyright {
+            position: absolute;
+            bottom: 20px;
+            font-size: 12px;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+
+<div class="error-container">
+    <div class="icon-warning">⚠</div>
+    <h1>Произошла техническая ошибка</h1>
+    <p>Извините, в данный момент сервер авторизации временно недоступен. Ведутся технические работы по улучшению системы. Пожалуйста, попробуйте повторить попытку позже.</p>
+    <a href="index.html" class="btn-home">Вернуться на главную</a>
+</div>
+
+<div class="copyright">
+    © Электронное правительство Республики Казахстан
+</div>
+
+</body>
+</html>
